@@ -1,9 +1,9 @@
 {
-  "versionCode": 409,
-  "versionName": "4.0.9",
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/a1-tools/black-box/main/releases/BlackBox-4.0.9.apk",
-  "sha256": "50721895770b85ca42060c26c8dee74dda127fc50485c6578233b64c8b56190d",
-  "size": 4196356,
-  "notes": "优化应用内更新：线路竞速、断点续传、拒绝错误页；修复重装失败丢包、安装异常误报成功等问题。",
+  "versionCode": 410,
+  "versionName": "4.0.10",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/a1-tools/black-box/main/releases/BlackBox-4.0.10.apk",
+  "sha256": "ad71cca8a3b6080c73fc553ca1cc63f5b538dbb94b04fe877019edb65cec9b94",
+  "size": 4216261,
+  "notes": "更新弹窗改版：图标与版本信息更清晰，更新内容分条显示，下载进度更直观；状态切换不再闪烁；新增「稍后」；修复旋转屏幕后弹窗消失。",
   "force": false
 }

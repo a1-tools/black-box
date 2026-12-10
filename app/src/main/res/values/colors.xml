@@ -7,4 +7,8 @@
     <color name="primary_text">#212121</color>
     <color name="secondary_text">#757575</color>
     <color name="white">#FFFFFFFF</color>
+    <!-- 更新弹窗 -->
+    <color name="update_surface">#F4F4F5</color>
+    <color name="update_track">#E4E4E7</color>
+    <color name="update_error">#B3261E</color>
 </resources>
